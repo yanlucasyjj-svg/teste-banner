@@ -1,0 +1,29 @@
+*{ 
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    flex-direction: row;
+    gap: 50px;
+    height: 70px;
+    background-color: #d00000;
+    color: aliceblue;
+}
+ 
+#div1{
+   padding-left: 10px;
+   padding-top: 10px;
+}
+
+#div2{
+    flex-direction: row;
+    align-items: start;
+    padding-left: 70px;
+    font-size: 200px;
+}
