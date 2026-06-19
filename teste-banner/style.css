@@ -18,12 +18,30 @@ nav{
  
 #div1{
    padding-left: 10px;
-   padding-top: 10px;
+  /* padding-top: 10px;*/
+}
+
+#div1 h3{
+    font-family: "Pacifico", cursive;
+    font-size: 25px;
+}
+p{
+    font-family: "Oswald", sans-serif;
 }
 
 #div2{
     flex-direction: row;
-    align-items: start;
-    padding-left: 70px;
-    font-size: 200px;
+    display: flex;
+    justify-content: center;
+    gap: 27px;
+    padding-left: 700px;
+    font-size: 20px;
+}
+#sec1{
+    background-size: 1920px;
+    height: 50vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Oswald", sans-serif;
 }
